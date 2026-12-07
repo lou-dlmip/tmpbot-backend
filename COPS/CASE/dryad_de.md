@@ -4,8 +4,8 @@ type: "case_study"
 language: "de"
 title: "Dryad-Projekt"
 version: "1.1"
-last_updated: 2026-11-15
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 14
@@ -49,9 +49,9 @@ Unser Monitoring-System war 5,5-mal günstiger als lokale Alternativen und 60 % 
 
 Zwei zentrale Elemente erwiesen sich als wirksam:
 
-### Erfolgsabhängige Vergütung
+### System erfolgsabhängiger Vergütung
 
-Ein System erfolgsabhängiger Zahlungen schützte die Wälder und erhöhte zugleich die Einkommen.
+Ein System erfolgsabhängiger Vergütung schützte die Wälder und erhöhte zugleich die Einkommen.
 
 ### Fernüberwachungssysteme
 

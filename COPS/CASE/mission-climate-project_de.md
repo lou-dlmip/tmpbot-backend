@@ -4,8 +4,8 @@ type: "case_study"
 language: "de"
 title: "Projekt Mission Climate"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 4
@@ -30,7 +30,7 @@ source_url: "https://asktmp.com/case-studies/mission-climate-project"
 
 ## Überblick
 
-Das Mission Climate Project (MCP) zeigt anhand von Daten und Analysen, wie ein dramatischer Klimawandel in den 2020er-Jahren zahlreiche soziale, wirtschaftliche, politische und demografische Probleme verschärfen und Instabilität verursachen wird. MCP liefert verschiedenen Interessengruppen konkrete Informationen darüber, wo klimabedingte Auswirkungen am schwersten ausfallen könnten, wie diese Auswirkungen voraussichtlich aussehen und was dagegen getan werden kann.
+Das Mission Climate Project (MCP) zeigt anhand von Daten und Analysen, wie eine dramatische Klimaverschiebung in den 2020er-Jahren zahlreiche soziale, wirtschaftliche, politische und demografische Probleme verschärfen und Instabilität verursachen wird. MCP liefert verschiedenen Interessengruppen konkrete Informationen darüber, wo klimabedingte Auswirkungen am schwersten ausfallen könnten, wie diese Auswirkungen voraussichtlich aussehen und was dagegen getan werden kann.
 
 Anders als die meisten Klimaanalysen, die in die ferne Zukunft blicken, konzentriert sich MCP ausschließlich auf die nächsten fünf bis zehn Jahre. Innerhalb dieses Zeitraums befassen wir uns mit Themen, die wir für geopolitische Stabilität und Dekarbonisierung für wichtig halten, etwa Ernährungssicherheit, Rohstoffe der Energiewende und Biodiversität. MCP stützt sich auf die etablierte Klimawissenschaft und liefert Entscheidungsträgern Erkenntnisse über die Risiken, die für sie relevant sind – auf kurzfristiger Zeitskala und mit Blick darauf, wie sich Wahrscheinlichkeit und Schwere der am stärksten destabilisierenden und schädlichsten Auswirkungen verändern.
 

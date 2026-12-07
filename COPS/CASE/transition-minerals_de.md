@@ -4,8 +4,8 @@ type: "case_study"
 language: "de"
 title: "Rohstoffe der Energiewende"
 version: "1.2"
-last_updated: 2026-11-22
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 2
@@ -36,7 +36,7 @@ source_url: "https://asktmp.com/case-studies/transition-minerals"
 
 ## Überblick
 
-Dies ist ein dreijähriges Projekt mit einem Volumen von 5 Mio. US-Dollar. Es soll die Risiken des kurzfristigen Klimawandels für die Lieferketten wichtiger Rohstoffe wie Kupfer und Lithium, die für die Energiewende benötigt werden, verstehen und angehen. Wir nutzen unsere einzigartigen Daten zu Klimafolgen in den nächsten 5 bis 10 Jahren, um Akteure dabei zu unterstützen, sich auf Extremwetterereignisse und damit verbundene Schocks vorzubereiten und darauf zu reagieren – und so die Widerstandsfähigkeit unserer Anstrengungen im Kampf gegen den Klimawandel zu sichern.
+Dies ist ein dreijähriges Projekt mit einem Volumen von 5 Mio. US-Dollar. Es soll die Risiken des kurzfristigen Klimawandels für die Lieferketten wichtiger Rohstoffe wie Kupfer und Lithium, die für die Energiewende benötigt werden, verstehen und angehen. Wir nutzen unsere einzigartigen Daten zu Klimafolgen in den nächsten fünf bis zehn Jahren, um Akteure dabei zu unterstützen, sich auf Extremwetterereignisse und damit verbundene Schocks vorzubereiten und darauf zu reagieren – und so die Widerstandsfähigkeit unserer Anstrengungen im Kampf gegen den Klimawandel zu sichern.
 
 Das Projekt soll die Resilienz nicht nur der Lieferketten stärken, sondern auch der Gemeinschaften und der Biodiversität, die von wichtigen Anlagen betroffen sind. Dazu bauen wir Partnerschaften in 15 Ländern auf und nutzen die Analysen von TMP zu kurzfristigen Klimarisiken, um Innovation und Zusammenarbeit anzustoßen.
 

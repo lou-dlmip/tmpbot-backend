@@ -3,9 +3,9 @@ id: "el-nino-risk-analysis"
 type: "case_study"
 language: "pt"
 title: "Análise de risco do El Niño"
-version: "1.0"
-last_updated: 2026-11-18
-source_lifecycle: "draft"
+version: "1.1"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 1
@@ -18,13 +18,14 @@ topics:
   - "critical-supply-chains"
   - "sovereign-debt"
 partners: []
-funders: []
+funders:
+  - "Uma organização filantrópica voltada ao clima (análise do Sudeste Asiático, 2026)"
 hero_image: "/images/case-studies/el-nino-risk-analysis.jpg"
 ---
 
 ## Visão geral
 
-Desenvolvemos análises de risco do El Niño para nossos clientes, começando pelo Canal do Panamá. O canal depende do lago Gatún e, quando o nível do lago cai, precisa limitar o calado dos navios e o número de travessias. Cruzamos mais de quatro décadas de dados de chuva com os níveis diários do lago desde 1965 para medir quanto o El Niño provoca essa escassez de água e, em seguida, projetamos o nível do lago para 2026–27 em três cenários: um El Niño fraco, um forte e um extremo. Desde então, aplicamos a mesma abordagem a usinas de energia, minas, commodities e orçamentos públicos no Sudeste Asiático, no Sul da Ásia e na América Latina.
+Desenvolvemos análises de risco do El Niño para nossos clientes, começando pelo Canal do Panamá. O canal depende do lago Gatún e, quando o nível do lago cai, precisa limitar o calado dos navios e o número de travessias. Cruzamos mais de quatro décadas de dados de chuva com os níveis diários do lago desde 1965 para medir como o El Niño provoca essa escassez de água e, em seguida, projetamos o nível do lago para 2026–27 em cenários de El Niño fraco, forte e super El Niño. Desde então, aplicamos a mesma abordagem a usinas de energia, minas, commodities negociadas no mercado e orçamentos públicos no Sudeste Asiático, no Sul da Ásia e na América Latina. Nossa análise de 2026 no Sudeste Asiático foi financiada por uma organização filantrópica voltada ao clima.
 
 ## Principais resultados
 

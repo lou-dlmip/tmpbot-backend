@@ -4,13 +4,13 @@ type: "case_study"
 language: "ja"
 title: "LandscopeとRiverscope"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 10
 year: 2016
-date: "2012年–現在"
+date: "2012–現在"
 start_year: 2012
 end_year: null
 topics: []
@@ -28,7 +28,7 @@ source_url: "https://asktmp.com/case-studies/landscope-and-riverscope"
 
 ## 概要
 
-英国政府のFCDOの委託を受け、私たちはLandscopeを開発しました。14の重要な指標を用いて新興市場全体の紛争リスクを評価する地理空間分析ソフトウェアです。同様に、International Riversの依頼で、水力発電セクターのリスクを評価するツールRiverscopeを作成し、281のダムのESGリスクを分析しました。
+英国政府のFCDOの委託を受け、当社はLandscopeを開発しました。14の重要な指標を用いて新興市場全体の紛争リスクを評価する地理空間分析ソフトウェアです。同様に、International Riversの依頼で、水力発電セクターのリスクを評価するツールRiverscopeを作成し、281のダムのESGリスクを分析しました。
 
 ## 主な成果
 

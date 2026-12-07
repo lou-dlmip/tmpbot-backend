@@ -3,8 +3,8 @@ id: "el-nino-risk-analysis"
 type: "case_study"
 language: "en"
 title: "El Niño Risk Analysis"
-version: "1.0"
-last_updated: 2026-11-18
+version: "1.1"
+last_updated: 2026-11-22
 source_lifecycle: "active"
 access_tier: "public"
 order: 1
@@ -17,13 +17,14 @@ topics:
   - "critical-supply-chains"
   - "sovereign-debt"
 partners: []
-funders: []
+funders:
+  - "A climate philanthropy (Southeast Asia analysis, 2026)"
 hero_image: "/images/case-studies/el-nino-risk-analysis.jpg"
 ---
 
 ## Overview
 
-We developed El Niño risk analysis for our clients, starting with the Panama Canal. The canal depends on Gatun Lake, and when the lake runs low, the canal must limit how deeply loaded ships can be and how many can pass. We matched more than four decades of rainfall data with the lake's daily water levels since 1965 to measure how El Niño drives these shortages, then forecast lake levels for 2026–27 under weak, strong and super El Niño scenarios. We have since applied the same approach to power plants, mines, traded commodities and government budgets across Southeast Asia, South Asia and Latin America.
+We developed El Niño risk analysis for our clients, starting with the Panama Canal. The canal depends on Gatun Lake, and when the lake runs low, the canal must limit how deeply loaded ships can be and how many can pass. We matched more than four decades of rainfall data with the lake's daily water levels since 1965 to measure how El Niño drives these shortages, then forecast lake levels for 2026–27 under weak, strong and super El Niño scenarios. We have since applied the same approach to power plants, mines, traded commodities and government budgets across Southeast Asia, South Asia and Latin America. Our 2026 analysis across Southeast Asia was funded by a climate philanthropy.
 
 ## Key results
 

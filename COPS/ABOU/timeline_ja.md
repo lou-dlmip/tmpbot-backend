@@ -4,13 +4,13 @@ type: "timeline"
 language: "ja"
 title: "沿革"
 version: "1.1"
-last_updated: 2026-11-22
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "handoff"
 access_tier: "public"
 entries:
   - year: 2026
-    title: "エルニーニョのリスク分析・パナマ運河"
+    title: "エルニーニョのリスク分析 · パナマ運河"
     case_study: "el-nino-risk-analysis"
   - year: 2023
     title: "移行鉱物"
@@ -47,7 +47,7 @@ entries:
     case_study: "forest-carbon-project"
 ---
 
-- 2026: エルニーニョのリスク分析・パナマ運河
+- 2026: エルニーニョのリスク分析 · パナマ運河
 - 2023: 移行鉱物
 - 2022: 地域社会の参画とエンパワーメントのための直接資金
 - 2021: ミッション・クライメート・プロジェクト

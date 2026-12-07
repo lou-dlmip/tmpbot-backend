@@ -4,8 +4,8 @@ type: "case_study"
 language: "fr"
 title: "Minerais de transition"
 version: "1.2"
-last_updated: 2026-11-22
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 2
@@ -46,4 +46,4 @@ L’analyse par TMP des chaînes d’approvisionnement en minerais de transition
 
 Les événements météorologiques extrêmes sont déjà assez perturbateurs en eux-mêmes. Mais ils aggravent aussi les problèmes sociaux, politiques et environnementaux existants, qui accroissent la menace de perturbation des chaînes d’approvisionnement. Les températures extrêmes augmenteront la probabilité de conflits et de différends dans les zones d’extraction et de transformation, entraînant de longs retards et des annulations de projets. Les précipitations extrêmes augmenteront le risque de rupture de bassins de résidus, comme lors de la catastrophe de Brumadinho. Et le manque de pluie aggravera la concurrence locale pour l’accès à l’eau.
 
-Notre analyse de plus de 300 sites de transformation a révélé que 43 % étaient exposés à des précipitations anormalement élevées ou faibles pour la saison. En Chine, de loin le premier transformateur mondial de minerais de transition, l’exposition atteignait 54 % des sites, tandis que 75 % peuvent s’attendre à des variations extrêmes vers des précipitations anormalement faibles pour la saison. Compte tenu de la dépendance de la Chine à des sources d’énergie tributaires de l’eau, comme l’hydroélectricité et les centrales thermiques, ces résultats suggèrent que la pénurie d’eau pourrait devenir une contrainte majeure pour la transformation en Chine.
+Notre analyse de plus de 300 sites de transformation a révélé que 43 % étaient exposés à des précipitations anormalement élevées ou faibles pour la saison. En Chine, de loin le premier transformateur mondial de minerais de transition, l’exposition atteignait 54 % des sites, tandis que 75 % peuvent s’attendre à des variations extrêmes vers des précipitations anormalement faibles pour la saison. Compte tenu de la dépendance de la Chine à des sources d’énergie tributaires de l’eau, comme l’hydroélectricité et les centrales thermiques, ces résultats suggèrent que la pénurie d’eau pourrait constituer une contrainte majeure pour la transformation en Chine.

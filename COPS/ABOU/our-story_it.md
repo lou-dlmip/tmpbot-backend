@@ -4,8 +4,8 @@ type: "about"
 language: "it"
 title: "La nostra storia"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "handoff"
 access_tier: "public"
 ---
@@ -18,4 +18,4 @@ All’inizio ci concentravamo soprattutto sul clima, dove abbiamo scoperto un pe
 
 Da lì ci siamo ampliati, preoccupati per la scarsa attenzione dedicata alla convergenza tra clima e pressioni sociali, economiche e politiche già esistenti. L’analisi tradizionale trattava questi fattori separatamente, senza cogliere come interagiscono e si amplificano a vicenda nei contesti reali. Senza comprendere queste connessioni, anche le soluzioni animate dalle migliori intenzioni si rivelavano spesso inefficaci.
 
-Abbiamo quindi deciso di applicare il nostro approccio a questi problemi, e lo facciamo da allora. Ascoltando le vostre esigenze reali invece di imporre soluzioni predefinite, trasformiamo queste convergenze complesse in vantaggi strategici in oltre 70 paesi, e continuiamo a crescere.
+Abbiamo quindi deciso di applicare il nostro approccio a questi problemi, e lo facciamo da allora. Ascoltando le vostre esigenze reali invece di imporre soluzioni predefinite, trasformiamo queste convergenze complesse in vantaggi strategici in oltre 70 Paesi, e continuiamo a crescere.

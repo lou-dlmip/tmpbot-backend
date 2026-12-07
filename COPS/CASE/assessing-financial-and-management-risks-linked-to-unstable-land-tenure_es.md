@@ -4,8 +4,8 @@ type: "case_study"
 language: "es"
 title: "Evaluación de riesgos financieros y de gestión vinculados a la tenencia inestable de la tierra"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 15

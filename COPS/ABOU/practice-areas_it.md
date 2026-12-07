@@ -4,8 +4,8 @@ type: "practice_areas"
 language: "it"
 title: "Aree di competenza"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 areas:
@@ -22,7 +22,7 @@ areas:
   - id: "tropical-deforestation"
     name: "deforestazione tropicale"
   - id: "critical-supply-chains"
-    name: "catene di approvvigionamento"
+    name: "catene di approvvigionamento critiche"
 ---
 
 - rischio climatico
@@ -31,4 +31,4 @@ areas:
 - debito sovrano
 - conflitti geostrategici
 - deforestazione tropicale
-- catene di approvvigionamento
+- catene di approvvigionamento critiche

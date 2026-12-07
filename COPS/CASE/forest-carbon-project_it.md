@@ -4,8 +4,8 @@ type: "case_study"
 language: "it"
 title: "Progetto Forest Carbon"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 16
@@ -31,6 +31,6 @@ Con il sostegno della Ford Foundation, abbiamo condotto un’analisi approfondit
 
 Le nostre analisi hanno portato allo sviluppo del sistema Dryad, pensato per convogliare i fondi direttamente alle comunità che dipendono dalle foreste e ridurre la dipendenza dagli intermediari internazionali. Il sistema rafforza la trasparenza e l’indipendenza del monitoraggio e della rendicontazione. Le nostre conclusioni e raccomandazioni sono state accolte da organizzazioni di advocacy come Rainforest Foundation UK, Forest Peoples Programme e REDD Monitor, a conferma della rilevanza e dell’impatto del nostro lavoro di fronte alle difficoltà persistenti dei mercati del carbonio forestale.
 
-## Lezioni importanti
+## Importanti lezioni apprese
 
 L’analisi ha rivelato che i costi nascosti su larga scala delle soluzioni ambientali restano spesso inesplorati, pur avendo implicazioni significative per gli investitori e i decisori politici. Metterli in evidenza può cambiare i termini del dibattito e orientare strategie più efficaci per affrontare le sfide climatiche, sociali e ambientali.

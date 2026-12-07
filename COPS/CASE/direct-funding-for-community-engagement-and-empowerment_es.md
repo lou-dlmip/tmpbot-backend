@@ -4,8 +4,8 @@ type: "case_study"
 language: "es"
 title: "Financiación directa para la participación y el empoderamiento comunitario"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 3

@@ -4,8 +4,8 @@ type: "about"
 language: "fr"
 title: "Vos problèmes ne rentrent pas dans des cases."
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "handoff"
 access_tier: "public"
 subtitle: "Nous non plus."

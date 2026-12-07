@@ -4,8 +4,8 @@ type: "case_study"
 language: "it"
 title: "Consulenza sui rischi ESG per una strategia di investimento responsabile"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 8

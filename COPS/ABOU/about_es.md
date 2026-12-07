@@ -4,8 +4,8 @@ type: "about"
 language: "es"
 title: "Sus problemas no encajan en categorías claras."
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "handoff"
 access_tier: "public"
 subtitle: "Nosotros tampoco."

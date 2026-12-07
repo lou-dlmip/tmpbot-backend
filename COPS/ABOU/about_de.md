@@ -4,8 +4,8 @@ type: "about"
 language: "de"
 title: "Ihre Probleme passen in keine Schublade."
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "handoff"
 access_tier: "public"
 subtitle: "Wir auch nicht."

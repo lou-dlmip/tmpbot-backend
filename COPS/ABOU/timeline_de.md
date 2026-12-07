@@ -4,8 +4,8 @@ type: "timeline"
 language: "de"
 title: "Zeitleiste"
 version: "1.1"
-last_updated: 2026-11-22
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "handoff"
 access_tier: "public"
 entries:

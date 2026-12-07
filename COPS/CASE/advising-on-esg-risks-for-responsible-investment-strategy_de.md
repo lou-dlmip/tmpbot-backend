@@ -4,8 +4,8 @@ type: "case_study"
 language: "de"
 title: "Beratung zu ESG-Risiken für eine verantwortungsvolle Anlagestrategie"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 8
@@ -41,7 +41,7 @@ Unsere Schulungen mit der Earthworm Foundation wurden für ihren praktischen Nut
 
 ## Gewonnene Erkenntnisse
 
-In der Privatwirtschaft besteht eine erhebliche Nachfrage nach bezahlbaren, fundierten Schulungen zu verantwortungsvollen Investitionen. Unsere Kurse haben gezeigt, dass relevante Inhalte von Fachleuten diese Lücke schließen und großes Interesse wecken können.
+In der Privatwirtschaft besteht eine erhebliche Nachfrage nach bezahlbaren, detaillierten Schulungen zu verantwortungsvollen Investitionen. Unsere Kurse haben gezeigt, dass relevante Inhalte von Fachleuten diese Lücke schließen und großes Interesse wecken können.
 
 ## Bewertung
 

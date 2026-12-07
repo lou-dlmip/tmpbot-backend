@@ -121,12 +121,15 @@ def test_page_audience(audience, expected):
 
 
 def test_real_cops_has_every_audience_page_loaded():
-    """The in-memory retriever loads all 24 active audience pages."""
+    """The in-memory retriever loads all 24 audience pages in all seven
+    languages (published 2026-12-07)."""
     pages = [d for d in MEMORY.docs if d.doc_type == "audience_page"]
-    assert len(pages) == 24
+    assert len(pages) == 24 * 7
+    assert len({d.doc_id for d in pages}) == 24
+    assert {d.language for d in pages} == {
+        "en", "ja", "es", "pt", "fr", "de", "it"}
     assert {d.audience for d in pages} == set(AUDIENCE_PAGE_KEYS)
-    assert all(d.language == "en" and d.access_tier == "public"
-               for d in pages)
+    assert all(d.access_tier == "public" for d in pages)
     assert all(d.doc_id == f"{d.audience.replace('_', '-')}-{d.topic}"
                for d in pages)
 

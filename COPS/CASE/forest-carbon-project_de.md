@@ -4,8 +4,8 @@ type: "case_study"
 language: "de"
 title: "Forest-Carbon-Projekt"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 16
@@ -31,6 +31,6 @@ Mit Unterstützung der Ford Foundation führten wir eine umfassende Analyse der 
 
 Unsere Erkenntnisse führten zur Entwicklung des Dryad-Systems, das Mittel direkt an waldabhängige Gemeinschaften leitet und die Abhängigkeit von internationalen Zwischenhändlern verringert. Dieses System stärkt Transparenz und Unabhängigkeit bei Monitoring und Berichterstattung. Unsere Ergebnisse und Empfehlungen wurden von Interessenorganisationen wie Rainforest Foundation UK, Forest Peoples Programme und REDD Monitor aufgegriffen – ein Beleg für die Relevanz und Wirkung unserer Arbeit angesichts der anhaltenden Probleme der Waldkohlenstoffmärkte.
 
-## Wichtige Erkenntnisse
+## Wichtige gewonnene Erkenntnisse
 
 Die Analyse zeigte, dass große, versteckte Kosten bei Umweltlösungen oft unbeachtet bleiben, obwohl sie für Investoren und politische Entscheidungsträger erhebliche Folgen haben. Wer diese Kosten sichtbar macht, kann die Debatte verändern und zu wirksameren Strategien im Umgang mit klimatischen, sozialen und ökologischen Herausforderungen beitragen.

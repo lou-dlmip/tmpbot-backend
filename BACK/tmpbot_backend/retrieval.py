@@ -15,8 +15,11 @@
 # Teasers come from the corpus_teasers view, which has no text column.
 #
 # Languages: the visitor's language is searched first, then English,
-# because most translations are still drafts (never retrieved) and the
-# model writes in the visitor's language whatever the source language.
+# so a document missing or unpublished in the visitor's language is
+# still found; when both match, the visitor's language wins. Since
+# 2026-12-07 every case study, bio, About file and audience page is
+# published in all seven languages. The model writes in the visitor's
+# language whatever the source language.
 #
 # Audience pages (COPS/AUDI, doc_type audience_page) are TMP's topic copy
 # written for one "Asking as" audience; the audience sits in the chunk
@@ -29,7 +32,8 @@
 # they would crowd case studies out of the six passages. Excluding them
 # instead would lose facts that only these pages hold (CSPARC, the RUSI
 # work, the battery-subsidy advice). In both cases at most
-# AUDIENCE_PAGE_LIMIT pages are kept per search, so case studies (the
+# AUDIENCE_PAGE_LIMIT pages are kept per search (cap_pages applies the
+# cap again after the two languages are merged), so case studies (the
 # only documents that can become cards) keep their places. The audience
 # rules only remove or reorder passages; they never widen the access
 # tiers.
@@ -265,6 +269,35 @@ def apply_audience(passages: Sequence[Passage],
             winners.append(p.doc_id)
             topics.add(topic)
     return [p for p in candidates
+            if p.audience is None or p.doc_id in winners]
+
+
+def cap_pages(passages: Sequence[Passage]) -> list[Passage]:
+    """Keep at most ``AUDIENCE_PAGE_LIMIT`` audience pages, one per topic.
+
+    ``apply_audience`` caps the pages of one search, but the database
+    retriever searches the visitor's language and English separately.
+    Since audience pages exist in every language (2026-12-07), the two
+    searches can pick different pages, so the cap is applied again to
+    the merged list. Scores are not changed; the best pages win.
+
+    Args:
+        passages: Merged passages, best first.
+
+    Returns:
+        list[Passage]: The same passages minus the surplus pages, in
+        the same order.
+    """
+    winners: list[str] = []
+    topics: set[str] = set()
+    for p in passages:
+        if p.audience is None or p.doc_id in winners:
+            continue
+        topic = p.topic or p.doc_id
+        if len(winners) < AUDIENCE_PAGE_LIMIT and topic not in topics:
+            winners.append(p.doc_id)
+            topics.add(topic)
+    return [p for p in passages
             if p.audience is None or p.doc_id in winners]
 
 
@@ -524,7 +557,9 @@ class PgRetriever:
                     [Teaser(r[0], r[1], r[2], r[3], r[4] or "")
                      for r in rows], language)
             conn.rollback()  # read only; also ends SET LOCAL ROLE
-        passages = merge_passages(enforce_tiers(found, identity), language)
+        merged = merge_passages(enforce_tiers(found, identity), language,
+                                limit=len(found))
+        passages = cap_pages(merged)[:MAX_PASSAGES]
         return RetrievalBundle(tuple(passages), tuple(teasers))
 
 

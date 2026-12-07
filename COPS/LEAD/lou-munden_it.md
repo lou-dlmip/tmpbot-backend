@@ -4,8 +4,8 @@ type: "leadership"
 language: "it"
 title: "Lou Munden"
 version: "1.0"
-last_updated: 2026-11-13
-source_lifecycle: "draft"
+last_updated: 2026-12-07
+source_lifecycle: "active"
 translation: "machine"
 access_tier: "public"
 order: 1
